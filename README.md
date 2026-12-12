@@ -12,8 +12,14 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Low-cost bare metal server: what to expect and check](low-cost-bare-metal-server-guide/) ([guide](https://phantomvps.com/blog/low-cost-bare-metal-server-guide?ref=github))
+- [No-KYC domain: what to know before you register](no-kyc-domain-what-to-know/) ([guide](https://phantomvps.com/blog/no-kyc-domain-what-to-know?ref=github))
 - [Proton alternatives: self-host your own services on a VPS](proton-alternative-self-hosted/) ([guide](https://phantomvps.com/blog/proton-alternative-self-hosted?ref=github))
 - [What is sudo tailscale up? Flags explained on a VPS](sudo-tailscale-up-flags-explained/) ([guide](https://phantomvps.com/blog/sudo-tailscale-up-flags-explained?ref=github))
+- [How to install Python venv on Ubuntu 24.04 (tested)](python-venv-and-pip-on-ubuntu-24-04/) ([guide](https://phantomvps.com/blog/python-venv-and-pip-on-ubuntu-24-04?ref=github))
+- [SOCKS5 proxy on a VPS with Dante: setup and test](socks5-proxy-on-a-vps-with-dante/) ([guide](https://phantomvps.com/blog/socks5-proxy-on-a-vps-with-dante?ref=github))
+- [SSH config file and ProxyJump: aliases and jump hosts](ssh-config-file-and-proxyjump/) ([guide](https://phantomvps.com/blog/ssh-config-file-and-proxyjump?ref=github))
+- [SSH keys from Windows PowerShell: ssh -i and icacls fix](ssh-keys-from-windows-powershell/) ([guide](https://phantomvps.com/blog/ssh-keys-from-windows-powershell?ref=github))
 - [Tailscale Serve and Funnel: share a private app from a VPS](tailscale-serve-and-funnel-on-a-vps/) ([guide](https://phantomvps.com/blog/tailscale-serve-and-funnel-on-a-vps?ref=github))
 - [V2Ray vs Xray: what is the difference and which to run](v2ray-vs-xray-whats-the-difference/) ([guide](https://phantomvps.com/blog/v2ray-vs-xray-whats-the-difference?ref=github))
 - [Verify a Monero payment: tx key and tx proof](verify-a-monero-payment-with-tx-key-and-proof/) ([guide](https://phantomvps.com/blog/verify-a-monero-payment-with-tx-key-and-proof?ref=github))
