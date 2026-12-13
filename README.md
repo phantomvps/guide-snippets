@@ -12,10 +12,16 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Dedicated server with 20 Gbps unmetered: what it means](20gbps-unmetered-dedicated-server/) ([guide](https://phantomvps.com/blog/20gbps-unmetered-dedicated-server?ref=github))
+- [VPS vs dedicated server: the real difference](difference-vps-and-dedicated-server/) ([guide](https://phantomvps.com/blog/difference-vps-and-dedicated-server?ref=github))
 - [Low-cost bare metal server: what to expect and check](low-cost-bare-metal-server-guide/) ([guide](https://phantomvps.com/blog/low-cost-bare-metal-server-guide?ref=github))
 - [No-KYC domain: what to know before you register](no-kyc-domain-what-to-know/) ([guide](https://phantomvps.com/blog/no-kyc-domain-what-to-know?ref=github))
 - [Proton alternatives: self-host your own services on a VPS](proton-alternative-self-hosted/) ([guide](https://phantomvps.com/blog/proton-alternative-self-hosted?ref=github))
+- [Pay for a VPS with crypto instead of Payeer](vps-payment-alternatives-to-payeer/) ([guide](https://phantomvps.com/blog/vps-payment-alternatives-to-payeer?ref=github))
 - [What is sudo tailscale up? Flags explained on a VPS](sudo-tailscale-up-flags-explained/) ([guide](https://phantomvps.com/blog/sudo-tailscale-up-flags-explained?ref=github))
+- [How to install Redis on Ubuntu 24.04 (tested)](install-redis-on-ubuntu-24-04/) ([guide](https://phantomvps.com/blog/install-redis-on-ubuntu-24-04?ref=github))
+- [How to install WordPress (LEMP) on Ubuntu 24.04 (tested)](install-wordpress-on-ubuntu-24-04/) ([guide](https://phantomvps.com/blog/install-wordpress-on-ubuntu-24-04?ref=github))
+- [Run a Monero node and P2Pool on a VPS: step by step](monero-node-and-p2pool-on-a-vps/) ([guide](https://phantomvps.com/blog/monero-node-and-p2pool-on-a-vps?ref=github))
 - [How to install Python venv on Ubuntu 24.04 (tested)](python-venv-and-pip-on-ubuntu-24-04/) ([guide](https://phantomvps.com/blog/python-venv-and-pip-on-ubuntu-24-04?ref=github))
 - [SOCKS5 proxy on a VPS with Dante: setup and test](socks5-proxy-on-a-vps-with-dante/) ([guide](https://phantomvps.com/blog/socks5-proxy-on-a-vps-with-dante?ref=github))
 - [SSH config file and ProxyJump: aliases and jump hosts](ssh-config-file-and-proxyjump/) ([guide](https://phantomvps.com/blog/ssh-config-file-and-proxyjump?ref=github))
