@@ -12,6 +12,7 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Run WireGuard in Docker on a VPS](wireguard-docker-vps/) ([guide](https://phantomvps.com/blog/wireguard-docker-vps?ref=github))
 - [3x-ui, Marzban or Hiddify Manager on a VPS: requirements and official commands](3x-ui-marzban-hiddify-on-a-vps/) ([guide](https://phantomvps.com/blog/3x-ui-marzban-hiddify-on-a-vps?ref=github))
 - [Run a Docker container as a service that restarts on boot](docker-container-restart-on-boot/) ([guide](https://phantomvps.com/blog/docker-container-restart-on-boot?ref=github))
 - [MetaTrader 5 on a Windows VPS: install, RDP and open at sign-in](metatrader-5-on-a-windows-vps/) ([guide](https://phantomvps.com/blog/metatrader-5-on-a-windows-vps?ref=github))
