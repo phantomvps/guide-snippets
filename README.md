@@ -12,6 +12,7 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Set up a Hysteria 2 client on Linux and Android](hysteria-2-client-linux-android/) ([guide](https://phantomvps.com/blog/hysteria-2-client-linux-android?ref=github))
 - [Run WireGuard in Docker on a VPS](wireguard-docker-vps/) ([guide](https://phantomvps.com/blog/wireguard-docker-vps?ref=github))
 - [3x-ui, Marzban or Hiddify Manager on a VPS: requirements and official commands](3x-ui-marzban-hiddify-on-a-vps/) ([guide](https://phantomvps.com/blog/3x-ui-marzban-hiddify-on-a-vps?ref=github))
 - [Run a Docker container as a service that restarts on boot](docker-container-restart-on-boot/) ([guide](https://phantomvps.com/blog/docker-container-restart-on-boot?ref=github))
