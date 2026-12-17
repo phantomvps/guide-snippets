@@ -12,6 +12,7 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Check network latency to an exchange from your VPS](measure-latency-to-exchange-vps/) ([guide](https://phantomvps.com/blog/measure-latency-to-exchange-vps?ref=github))
 - [Set up a Hysteria 2 client on Linux and Android](hysteria-2-client-linux-android/) ([guide](https://phantomvps.com/blog/hysteria-2-client-linux-android?ref=github))
 - [Run WireGuard in Docker on a VPS](wireguard-docker-vps/) ([guide](https://phantomvps.com/blog/wireguard-docker-vps?ref=github))
 - [3x-ui, Marzban or Hiddify Manager on a VPS: requirements and official commands](3x-ui-marzban-hiddify-on-a-vps/) ([guide](https://phantomvps.com/blog/3x-ui-marzban-hiddify-on-a-vps?ref=github))
