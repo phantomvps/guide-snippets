@@ -12,6 +12,8 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [IPMI Monitoring on a Dedicated Server with ipmitool](ipmi-monitoring-ipmitool-dedicated/) ([guide](https://phantomvps.com/blog/ipmi-monitoring-ipmitool-dedicated?ref=github))
+- [tailscale status: Read the Output on a VPS](tailscale-status-output-explained/) ([guide](https://phantomvps.com/blog/tailscale-status-output-explained?ref=github))
 - [Fix vLLM With CUDA 13: Driver and Wheel Mismatch](fix-vllm-cuda-13-mismatch/) ([guide](https://phantomvps.com/blog/fix-vllm-cuda-13-mismatch?ref=github))
 - [Check network latency to an exchange from your VPS](measure-latency-to-exchange-vps/) ([guide](https://phantomvps.com/blog/measure-latency-to-exchange-vps?ref=github))
 - [Set up a Hysteria 2 client on Linux and Android](hysteria-2-client-linux-android/) ([guide](https://phantomvps.com/blog/hysteria-2-client-linux-android?ref=github))
