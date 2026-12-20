@@ -12,6 +12,8 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Anti-DDoS Basics for a VPS: What You Can Do Yourself](anti-ddos-basics-vps-self-help/) ([guide](https://phantomvps.com/blog/anti-ddos-basics-vps-self-help?ref=github))
+- [Run Caddy as a systemd Service on Ubuntu 24.04](caddy-systemd-service-ubuntu/) ([guide](https://phantomvps.com/blog/caddy-systemd-service-ubuntu?ref=github))
 - [IPMI Monitoring on a Dedicated Server with ipmitool](ipmi-monitoring-ipmitool-dedicated/) ([guide](https://phantomvps.com/blog/ipmi-monitoring-ipmitool-dedicated?ref=github))
 - [tailscale status: Read the Output on a VPS](tailscale-status-output-explained/) ([guide](https://phantomvps.com/blog/tailscale-status-output-explained?ref=github))
 - [Fix vLLM With CUDA 13: Driver and Wheel Mismatch](fix-vllm-cuda-13-mismatch/) ([guide](https://phantomvps.com/blog/fix-vllm-cuda-13-mismatch?ref=github))
