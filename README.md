@@ -12,6 +12,7 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Let's Encrypt HTTPS on a VPS With Certbot](https-letsencrypt-certbot-vps/) ([guide](https://phantomvps.com/blog/https-letsencrypt-certbot-vps?ref=github))
 - [Anti-DDoS Basics for a VPS: What You Can Do Yourself](anti-ddos-basics-vps-self-help/) ([guide](https://phantomvps.com/blog/anti-ddos-basics-vps-self-help?ref=github))
 - [Run Caddy as a systemd Service on Ubuntu 24.04](caddy-systemd-service-ubuntu/) ([guide](https://phantomvps.com/blog/caddy-systemd-service-ubuntu?ref=github))
 - [IPMI Monitoring on a Dedicated Server with ipmitool](ipmi-monitoring-ipmitool-dedicated/) ([guide](https://phantomvps.com/blog/ipmi-monitoring-ipmitool-dedicated?ref=github))
