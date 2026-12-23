@@ -12,6 +12,8 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Fix: 'nvcc' is not recognized on Windows (CUDA PATH)](fix-nvcc-not-recognized-windows/) ([guide](https://phantomvps.com/blog/fix-nvcc-not-recognized-windows?ref=github))
+- [VPS snapshots vs backups: what each one protects](vps-snapshot-vs-backup/) ([guide](https://phantomvps.com/blog/vps-snapshot-vs-backup?ref=github))
 - [DNS DDoS protection: what you can do for your own DNS](dns-ddos-protection-basics/) ([guide](https://phantomvps.com/blog/dns-ddos-protection-basics?ref=github))
 - [Let's Encrypt HTTPS on a VPS With Certbot](https-letsencrypt-certbot-vps/) ([guide](https://phantomvps.com/blog/https-letsencrypt-certbot-vps?ref=github))
 - [Anti-DDoS Basics for a VPS: What You Can Do Yourself](anti-ddos-basics-vps-self-help/) ([guide](https://phantomvps.com/blog/anti-ddos-basics-vps-self-help?ref=github))
