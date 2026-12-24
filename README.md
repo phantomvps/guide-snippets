@@ -12,6 +12,7 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [VPS or dedicated server for Minecraft: how to decide](vps-or-dedicated-for-minecraft/) ([guide](https://phantomvps.com/blog/vps-or-dedicated-for-minecraft?ref=github))
 - [Fix: 'nvcc' is not recognized on Windows (CUDA PATH)](fix-nvcc-not-recognized-windows/) ([guide](https://phantomvps.com/blog/fix-nvcc-not-recognized-windows?ref=github))
 - [VPS snapshots vs backups: what each one protects](vps-snapshot-vs-backup/) ([guide](https://phantomvps.com/blog/vps-snapshot-vs-backup?ref=github))
 - [DNS DDoS protection: what you can do for your own DNS](dns-ddos-protection-basics/) ([guide](https://phantomvps.com/blog/dns-ddos-protection-basics?ref=github))
