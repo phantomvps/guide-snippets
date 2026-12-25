@@ -12,6 +12,8 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [Docker volumes and backups on a VPS](docker-volumes-backup-vps/) ([guide](https://phantomvps.com/blog/docker-volumes-backup-vps?ref=github))
+- [Set up unattended Windows updates and RDP on a VPS](windows-vps-updates-rdp-settings/) ([guide](https://phantomvps.com/blog/windows-vps-updates-rdp-settings?ref=github))
 - [VPS or dedicated server for Minecraft: how to decide](vps-or-dedicated-for-minecraft/) ([guide](https://phantomvps.com/blog/vps-or-dedicated-for-minecraft?ref=github))
 - [Fix: 'nvcc' is not recognized on Windows (CUDA PATH)](fix-nvcc-not-recognized-windows/) ([guide](https://phantomvps.com/blog/fix-nvcc-not-recognized-windows?ref=github))
 - [VPS snapshots vs backups: what each one protects](vps-snapshot-vs-backup/) ([guide](https://phantomvps.com/blog/vps-snapshot-vs-backup?ref=github))
