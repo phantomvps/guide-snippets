@@ -12,6 +12,8 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [How to set up HAProxy load balancing for two backends](haproxy-load-balancing-two-backends/) ([guide](https://phantomvps.com/blog/haproxy-load-balancing-two-backends?ref=github))
+- [Monero Wallet CLI on a VPS: Create and Use a Wallet](monero-wallet-cli-vps-guide/) ([guide](https://phantomvps.com/blog/monero-wallet-cli-vps-guide?ref=github))
 - [Docker volumes and backups on a VPS](docker-volumes-backup-vps/) ([guide](https://phantomvps.com/blog/docker-volumes-backup-vps?ref=github))
 - [Set up unattended Windows updates and RDP on a VPS](windows-vps-updates-rdp-settings/) ([guide](https://phantomvps.com/blog/windows-vps-updates-rdp-settings?ref=github))
 - [VPS or dedicated server for Minecraft: how to decide](vps-or-dedicated-for-minecraft/) ([guide](https://phantomvps.com/blog/vps-or-dedicated-for-minecraft?ref=github))
