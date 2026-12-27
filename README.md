@@ -12,6 +12,8 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 
 ## Guides
 
+- [What is a CDN service and when does a VPS site need one](what-is-a-cdn-service/) ([guide](https://phantomvps.com/blog/what-is-a-cdn-service?ref=github))
+- [What is Caddy? A web server with automatic HTTPS explained](what-is-caddy-web-server/) ([guide](https://phantomvps.com/blog/what-is-caddy-web-server?ref=github))
 - [How to set up HAProxy load balancing for two backends](haproxy-load-balancing-two-backends/) ([guide](https://phantomvps.com/blog/haproxy-load-balancing-two-backends?ref=github))
 - [Monero Wallet CLI on a VPS: Create and Use a Wallet](monero-wallet-cli-vps-guide/) ([guide](https://phantomvps.com/blog/monero-wallet-cli-vps-guide?ref=github))
 - [Docker volumes and backups on a VPS](docker-volumes-backup-vps/) ([guide](https://phantomvps.com/blog/docker-volumes-backup-vps?ref=github))
