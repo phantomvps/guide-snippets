@@ -53,3 +53,5 @@ MIT license. Made by the [PhantomVPS](https://phantomvps.com/?ref=github) team.
 - [V2Ray vs Xray: what is the difference and which to run](v2ray-vs-xray-whats-the-difference/) ([guide](https://phantomvps.com/blog/v2ray-vs-xray-whats-the-difference?ref=github))
 - [Verify a Monero payment: tx key and tx proof](verify-a-monero-payment-with-tx-key-and-proof/) ([guide](https://phantomvps.com/blog/verify-a-monero-payment-with-tx-key-and-proof?ref=github))
 - [WireGuard: add a second phone or laptop (peer) to your VPS](wireguard-add-more-devices-peers/) ([guide](https://phantomvps.com/blog/wireguard-add-more-devices-peers?ref=github))
+- [How to test a VPS IP from your country before you buy](check-vps-ip-reachability/) ([guide](https://phantomvps.com/blog/check-vps-ip-reachability?ref=github))
+- [Monero address types explained](monero-address-types-explained/) ([guide](https://phantomvps.com/blog/monero-address-types-explained?ref=github))
